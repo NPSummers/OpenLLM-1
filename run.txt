@@ -1,0 +1,10 @@
+python -m opengpt1.train `
+  --hf-dataset-name HuggingFaceGECLM/REDDIT_submissions `
+  --hf-split tifu `
+  --text-column selftext `
+  --output-dir artifacts/opengpt1 `
+  --context-length 1024 `
+  --batch-size 16 `
+  --learning-rate 2e-4 `
+  --max-steps 40000 `
+  --tokenizer artifacts/tokenizer
